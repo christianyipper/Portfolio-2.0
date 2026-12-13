@@ -91,6 +91,19 @@ const motionProjects: Project[] = [
             ],
         },
     },
+        {
+        title: "MacKonner Game Post",
+        client: "Team MacKonner",
+        subtitle: "",
+        description: "A creative stint for pro pickleball athlete MacKonner Dy. The background featured the buildings and landscape of London Ontario, the host city for the CNPL tournament. His team, the Vancouver Owls, is featured throughout the composition, with feathers and their logo incorporated into the border of the design.",
+        icons: ["Photoshop", "AfterEffects", "Figma"],
+
+        logo: "",
+        logoAlt: "Team MacKonner",
+        thumbnail: "/img/photography/mackonner-shoot/MacKonner-CNPL-London.jpg",
+        thumbnailAlt: "/img/blank-bg-1080x1450.jpg",
+        screens: [],
+    },
     {
         title: "Combine Ad 2026",
         client: "BCHL Refs",
