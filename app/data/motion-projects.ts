@@ -2,21 +2,6 @@ import type { Project } from "./types";
 
 const motionProjects: Project[] = [
     {
-        title: "Combine Intro 2026",
-        client: "BCHL Refs",
-        subtitle: "",
-        description: "From camera raw to design in motion, this was a quick project that utilized my diverse skillset. With only half a day to shoot last year's event, the challenge was trying to find photos that fit into a composition for this year's combine intro. Editing in Photoshop took the brunt of my time, where I edited photos, added effects, and reused adjustment layers to create a rugged stylistic approach. To wrap it up, I imported all my assets over to After Effects where a few basic masking techniques elevates this static graphic.",
-        icons: ["AfterEffects", "Photoshop"],
-
-        logo: "",
-        logoAlt: "BCHL Officials logo",
-        thumbnail: "/img/blank-bg-1080x1450.jpg",
-        thumbnailAlt: "Video background",
-        video: "/img/bchlrefs/2026-combine/combine-intro-2026.mp4",
-        videoThumbnail: "/img/blank-bg-1080x1450.jpg",
-        screens: [],
-    },
-    {
         title: "MacKonner Game Post",
         client: "Team MacKonner",
         subtitle: "",
@@ -103,6 +88,21 @@ const motionProjects: Project[] = [
                 "Option to enable custom referee or lines for new officials not in the database.",
             ],
         },
+    },
+    {
+        title: "Combine Intro 2026",
+        client: "BCHL Refs",
+        subtitle: "",
+        description: "From camera raw to design in motion, this was a quick project that utilized my diverse skillset. With only half a day to shoot last year's event, the challenge was trying to find photos that fit into a composition for this year's combine intro. Editing in Photoshop took the brunt of my time, where I edited photos, added effects, and reused adjustment layers to create a rugged stylistic approach. To wrap it up, I imported all my assets over to After Effects where a few basic masking techniques elevates this static graphic.",
+        icons: ["AfterEffects", "Photoshop"],
+
+        logo: "",
+        logoAlt: "BCHL Officials logo",
+        thumbnail: "/img/blank-bg-1080x1450.jpg",
+        thumbnailAlt: "Video background",
+        video: "/img/bchlrefs/2026-combine/combine-intro-2026.mp4",
+        videoThumbnail: "/img/blank-bg-1080x1450.jpg",
+        screens: [],
     },
     {
         title: "Combine Ad 2026",
