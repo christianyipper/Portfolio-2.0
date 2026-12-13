@@ -25,7 +25,7 @@ const motionProjects: Project[] = [
 
         logo: "",
         logoAlt: "Team MacKonner",
-        thumbnail: "/img/photography/mackonner-shoot/MacKonner-CNPL-London.jpg",
+        thumbnail: "/img/mackonner/MacKonner-CNPL-London.jpg",
         thumbnailAlt: "/img/blank-bg-1080x1450.jpg",
         screens: [],
     },
